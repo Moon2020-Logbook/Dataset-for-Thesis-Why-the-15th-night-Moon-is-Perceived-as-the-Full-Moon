@@ -2,6 +2,8 @@
 
 **論文タイトル:** なぜ十五夜月が満月と思われるのか ―宣明暦と東山連峰にみる認識の起源―
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.18501098.svg)](https://doi.org/10.5281/zenodo.18501098)
+
 本リポジトリは、上記論文で使用したプログラムおよびデータセットです。なお、教養卒論とは、東京科学大学学士3年次に実施される文系教養必修科目の名称です。
 
 ## 動作環境
@@ -91,4 +93,5 @@
     * 宣明暦計算モジュール群。`EXPORT.py` を実行すると `log/` に宣明暦データが出力されます。
 * **screening/**
     * **screening.py**: `senmyo.json` と `log/` 内のデータを比較し、不一致（CRITICAL/CHECK）を検出します。 `screening_results.txt` を生成します。
+
     * **senmyo_error.py**: `senmyo.json` と `de441.json` を比較し、朔の時刻の計算誤差を検証します。
